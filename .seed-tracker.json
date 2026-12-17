@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-16T17:51:09.340Z"
+    },
+    "Q0.9": {
+      "questionId": "Q0.9",
+      "title": "Print Integer with Explicit Sign",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-17T02:18:11.170Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T02:18:03.267Z"
+  "lastSynced": "2026-12-17T02:18:11.170Z"
 }
