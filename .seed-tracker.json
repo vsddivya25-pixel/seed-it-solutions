@@ -1,5 +1,6 @@
 {
   "version": "2.0.0",
+  "lastSynced": "2026-12-22T16:53:29.438Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -212,8 +213,26 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:25:06.772Z"
+    },
+    "Q0.16": {
+      "questionId": "Q0.16",
+      "title": "Zero Padded Integer Formatting",
+      "slug": "basic-level-0-datatypes-16",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-22T16:53:29.437Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-20T09:24:31.276Z"
+  "projects": []
 }
